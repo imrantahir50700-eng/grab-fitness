@@ -5,62 +5,138 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Free Home Workout Plans — Grab Fitness</title>
 <meta name="description" content="Grab Fitness by Fit Bestie — free home-workout plans: the 30-day Just 2 Moves plan, No-Skip Meal Guide, Glow-Up Routine and Skinny to Strong plan.">
+<meta property="og:title" content="Free Home Workout Plans — Grab Fitness">
+<meta property="og:description" content="Grab Fitness by Fit Bestie — free home-workout plans: the 30-day Just 2 Moves plan, No-Skip Meal Guide, Glow-Up Routine and Skinny to Strong plan.">
+<meta property="og:image" content="logo.png">
 <style>
+:root{--green:#06110C;--green2:#1d3a28;--gold:#d4af37;--red:#A31C1B;--red2:#841512;--bg:#faf7f2;--ink:#171717;--muted:#5b564d;--line:#e9e0cf;--card:#ffffff}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#faf7f2;color:#171717;line-height:1.55}
-header{background:#06110C;color:#fff;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
-header .logo{font-size:22px;font-weight:800;letter-spacing:.5px}
-header .logo span{color:#d4af37}
-nav a{color:#fff;text-decoration:none;margin-left:14px;font-size:14px;opacity:.9}
-nav a:hover{opacity:1;text-decoration:underline}
-.hero{background:linear-gradient(135deg,#06110C,#1d3a28);color:#fff;padding:38px 18px;text-align:center}
-.hero h1{font-size:30px;margin-bottom:8px}
-.hero h1 span{color:#d4af37}
-.hero p{opacity:.92;max-width:560px;margin:0 auto}
-.wrap{max-width:860px;margin:0 auto;padding:22px 16px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:20px 0}
-.card{background:#fff;border:1px solid #e7dfd2;border-radius:14px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
-.card h3{font-size:19px;margin-bottom:6px}
-.card .kw{display:inline-block;background:#A31C1B;color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:2px 10px;margin-bottom:8px}
-.card p{font-size:14px;color:#444;margin-bottom:12px}
-.btn{display:inline-block;background:#A31C1B;color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:10px;font-size:15px}
-.btn:hover{background:#841512}
-h2{font-size:23px;margin:22px 0 10px}
-h2:first-child{margin-top:0}
-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.05)}
-th{background:#06110C;color:#fff;text-align:left;padding:10px 12px;font-size:14px}
-td{padding:9px 12px;border-top:1px solid #eee5d5;font-size:14px;vertical-align:top}
-tr:nth-child(even) td{background:#fbf8f1}
-.rule{background:#fff;border-left:4px solid #d4af37;border-radius:8px;padding:14px 16px;margin:10px 0;box-shadow:0 1px 5px rgba(0,0,0,.05)}
-.rule h3{font-size:16px;margin-bottom:4px}
-.rule p{font-size:14px;color:#444}
-.note{background:#fdf3e3;border:1px solid #ecd9ac;border-radius:10px;padding:14px 16px;font-size:14px;margin:16px 0}
-footer{background:#06110C;color:#cfd8d2;text-align:center;padding:22px 16px;font-size:13px;margin-top:30px}
-footer a{color:#d4af37;text-decoration:none}
-.small{font-size:13px;color:#666}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+img{max-width:100%}
+header{position:sticky;top:0;z-index:50;background:rgba(6,17,12,.97);color:#fff;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;box-shadow:0 2px 14px rgba(0,0,0,.25)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.brand img{width:40px;height:40px;border-radius:50%;border:2px solid var(--gold);object-fit:cover}
+.brand .logo{font-size:20px;font-weight:800;letter-spacing:.5px}
+.brand .logo span{color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;gap:2px}
+nav a{color:#fff;text-decoration:none;font-size:13.5px;padding:6px 10px;border-radius:20px;opacity:.85}
+nav a:hover{opacity:1;background:rgba(255,255,255,.12)}
+nav a.on{opacity:1;background:var(--red);font-weight:700}
+.hero{background:radial-gradient(900px 420px at 85% -10%,#2e5a3c 0%,transparent 60%),linear-gradient(135deg,var(--green),var(--green2));color:#fff;padding:46px 18px 40px;text-align:center}
+.hero .avatar{width:118px;height:118px;border-radius:50%;border:3px solid var(--gold);object-fit:cover;box-shadow:0 10px 30px rgba(0,0,0,.35);margin-bottom:14px}
+.hero h1{font-size:34px;line-height:1.2;margin-bottom:10px}
+.hero h1 span{color:var(--gold)}
+.hero p{opacity:.94;max-width:600px;margin:0 auto 18px;font-size:16.5px}
+.hero .cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:30px;font-size:15.5px;box-shadow:0 6px 18px rgba(163,28,27,.35);transition:transform .15s,background .15s}
+.btn:hover{background:var(--red2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;border:2px solid rgba(255,255,255,.75);box-shadow:none}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.chip{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:20px;padding:4px 13px;font-size:13px}
+.chip b{color:var(--gold)}
+.stats{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;max-width:860px;margin:-22px auto 0;padding:0 16px;position:relative;z-index:2}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.07);padding:12px 18px;text-align:center;min-width:118px;flex:1}
+.stat b{display:block;font-size:21px;color:var(--green)}
+.stat span{font-size:12.5px;color:var(--muted)}
+.wrap{max-width:900px;margin:0 auto;padding:26px 16px 10px}
+h2{font-size:24px;margin:26px 0 12px;line-height:1.3}
+h2:first-child{margin-top:4px}
+.lead{font-size:16px;color:#333;max-width:680px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--gold);border-radius:16px;padding:20px;box-shadow:0 3px 10px rgba(0,0,0,.05);transition:transform .18s,box-shadow .18s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 28px rgba(0,0,0,.1)}
+.card.red{border-top-color:var(--red)}.card.green{border-top-color:var(--green2)}
+.card h3{font-size:19.5px;margin:8px 0 6px;line-height:1.3}
+.card p{font-size:14.5px;color:var(--muted);margin-bottom:16px;flex:1}
+.card .btn{align-self:flex-start;padding:10px 18px;font-size:14.5px}
+.kw{display:inline-block;background:var(--red);color:#fff;font-size:12px;font-weight:800;letter-spacing:.4px;border-radius:20px;padding:3px 11px}
+.kw.gold{background:var(--gold);color:var(--green)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:16px 0}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.step .n{width:34px;height:34px;border-radius:50%;background:var(--green);color:var(--gold);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:16px;margin-bottom:8px}
+.step h3{font-size:16.5px;margin-bottom:4px}
+.step p{font-size:14px;color:var(--muted)}
+.note{background:#fdf3e3;border:1px solid #ecd9ac;border-radius:12px;padding:15px 17px;font-size:14.5px;margin:18px 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:9px 0;padding:13px 16px}
+details summary{font-weight:700;cursor:pointer;font-size:15.5px;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";float:right;color:var(--red);font-size:19px;font-weight:800}
+details[open ] summary::after{content:"\2013"}
+details p{font-size:14.5px;color:var(--muted);margin-top:7px}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:12px;margin:16px 0}
+.day{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:14px 15px;box-shadow:0 2px 6px rgba(0,0,0,.04)}
+.day .d{display:inline-block;background:var(--green);color:var(--gold);font-weight:800;font-size:12px;border-radius:6px;padding:2px 9px;margin-bottom:6px}
+.day h3{font-size:16px;margin-bottom:3px}
+.day p{font-size:13.5px;color:var(--muted)}
+.rule{background:var(--card);border-left:5px solid var(--gold);border-radius:10px;padding:15px 17px;margin:11px 0;box-shadow:0 1px 5px rgba(0,0,0,.05)}
+.rule h3{font-size:16.5px;margin-bottom:4px}
+.rule p{font-size:14.5px;color:#3d3a34}
+.phero{background:linear-gradient(135deg,var(--green),var(--green2));color:#fff;border-radius:18px;padding:30px 22px;margin:22px 0 6px;text-align:center}
+.phero .kw{margin-bottom:10px}
+.phero h2{color:#fff;margin:0 0 8px;font-size:27px}
+.phero h2 span{color:var(--gold)}
+.phero p{opacity:.93;max-width:560px;margin:0 auto 16px}
+.pnav{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 6px}
+.pnav a{flex:1;min-width:180px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 15px;text-decoration:none;color:var(--ink);font-size:14px;box-shadow:0 2px 6px rgba(0,0,0,.04)}
+.pnav a b{display:block;font-size:15.5px;color:var(--green)}
+.pnav a:hover{border-color:var(--gold)}
+footer{background:var(--green);color:#cfd8d2;text-align:center;padding:26px 16px 86px;font-size:13.5px;margin-top:34px}
+footer a{color:var(--gold);text-decoration:none}
+.small{font-size:13px;color:#8b8578}
+footer .small{color:#9fb3a6}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(6,17,12,.97);padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 -4px 16px rgba(0,0,0,.25)}
+.stickybar span{color:#fff;font-size:13.5px}
+.stickybar span b{color:var(--gold)}
+.stickybar a{background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:13.5px;padding:9px 15px;border-radius:22px;white-space:nowrap}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.rv.in{opacity:1;transform:none}
+@media(max-width:560px){.hero h1{font-size:28px}.phero h2{font-size:23px}.stat{min-width:100px;padding:10px 8px}}
 </style>
 <!-- ADSTERRA: paste ad codes here after account approval -->
 </head>
 <body>
-<header><div class="logo">GRAB <span>FITNESS</span></div><nav><a href="index.html" style="font-weight:700;text-decoration:underline">Home</a><a href="plan.html">30-Day Plan</a><a href="fix.html">Meal Guide</a><a href="glow.html">Glow Routine</a><a href="gain.html">Skinny to Strong</a></nav></header>
+<header><a class="brand" href="index.html"><img src="logo.png" alt="Fit Bestie"><span class="logo">GRAB <span>FITNESS</span></span></a><nav><a href="index.html" class="on">Home</a><a href="plan.html">30-Day Plan</a><a href="fix.html">Meal Guide</a><a href="glow.html">Glow Routine</a><a href="gain.html">Skinny to Strong</a></nav></header>
 
-<div class="hero"><h1>Your Daily Home-Workout <span>Bestie</span></h1>
-<p>Free plans, two moves a day, zero equipment. Pick your goal below — every plan is free, forever.</p></div>
+<div class="hero"><img class="avatar" src="logo.png" alt="Fit Bestie character">
+<h1>Your Daily Home-Workout <span>Bestie</span></h1>
+<p>Free plans, two moves a day, zero equipment. Pick your goal below — every plan is free, forever.</p>
+<div class="cta"><a class="btn" href="#plans">Choose your free plan</a><a class="btn ghost" href="https://www.facebook.com/profile.php?id=61586488722090">Watch on Facebook</a></div>
+<div class="chips"><span class="chip">Comment <b>PLAN</b> — 30-Day Plan</span><span class="chip">Comment <b>FIX</b> — Meal Guide</span><span class="chip">Comment <b>GLOW</b> — Glow Routine</span><span class="chip">Comment <b>GAIN</b> — Skinny to Strong</span></div></div>
+<div class="stats">
+<div class="stat"><b>51+</b><span>free videos</span></div>
+<div class="stat"><b>4</b><span>free plans</span></div>
+<div class="stat"><b>0</b><span>equipment needed</span></div>
+<div class="stat"><b>2</b><span>moves a day</span></div>
+</div>
 <div class="wrap">
-<h2>Choose your free plan</h2>
+<h2 id="plans">Choose your free plan</h2>
+<p class="lead">Four goals, four free plans. Every plan comes from the Fit Bestie reels — watch the video, comment the keyword, and follow the plan here, day by day.</p>
 <div class="cards">
-<div class="card"><span class="kw">Comment: PLAN</span><h3>Just 2 Moves — 30-Day Plan</h3>
+<div class="card rv"><span class="kw">Comment: PLAN</span><h3>Just 2 Moves — 30-Day Plan</h3>
 <p>Two moves a day for 30 days: deep core, glutes, arms, thighs and more. The full day-by-day plan from the Fit Bestie reels.</p><a class="btn" href="plan.html">Open the plan</a></div>
-<div class="card"><span class="kw">Comment: FIX</span><h3>No-Skip Meal Guide</h3>
+<div class="card red rv"><span class="kw gold">Comment: FIX</span><h3>No-Skip Meal Guide</h3>
 <p>Stop skipping meals and crash dieting. Simple eating rules that keep you full, energised and actually changing.</p><a class="btn" href="fix.html">Open the guide</a></div>
-<div class="card"><span class="kw">Comment: GLOW</span><h3>Full Glow-Up Routine</h3>
+<div class="card green rv"><span class="kw">Comment: GLOW</span><h3>Full Glow-Up Routine</h3>
 <p>Seven small daily habits — water, walks, sleep, protein and face care — that build a real glow from the inside.</p><a class="btn" href="glow.html">Open the routine</a></div>
-<div class="card"><span class="kw">Comment: GAIN</span><h3>Skinny to Strong — 90-Day Plan</h3>
+<div class="card rv"><span class="kw gold">Comment: GAIN</span><h3>Skinny to Strong — 90-Day Plan</h3>
 <p>Under-fuelled, not weak. The food + training + sleep system to build healthy muscle at home in 90 days.</p><a class="btn" href="gain.html">Open the plan</a></div>
 </div>
-<div class="note"><strong>How it works:</strong> watch a Fit Bestie reel on Facebook, comment the keyword shown in the video (PLAN, FIX, GLOW or GAIN), and you will be guided to the matching free plan on this page. Bookmark this site — new plans are added here first.</div>
+<h2>How it works</h2>
+<div class="steps">
+<div class="step rv"><div class="n">1</div><h3>Watch a reel</h3><p>Every day, new 2-move reels go up on the Fit Bestie Facebook Page and Instagram.</p></div>
+<div class="step rv"><div class="n">2</div><h3>Comment the keyword</h3><p>Each video shows one keyword — PLAN, FIX, GLOW or GAIN. Comment it on the video.</p></div>
+<div class="step rv"><div class="n">3</div><h3>Follow your plan here</h3><p>You will be guided to the matching free plan on this site. Bookmark it — new plans land here first.</p></div>
+</div>
 <h2>Why two moves?</h2>
-<p>Big workouts fail because they feel big. Two moves a day is small enough to never skip — and small days, repeated, are what actually change a body. Every plan here is built on that one idea: <strong>slow, fed and consistent beats fast and starving.</strong></p>
+<p class="lead">Big workouts fail because they feel big. Two moves a day is small enough to never skip — and small days, repeated, are what actually change a body. Every plan here is built on that one idea: <strong>slow, fed and consistent beats fast and starving.</strong></p>
+<h2>Questions</h2>
+<details><summary>Is everything really free?</summary><p>Yes — every plan on this site is free, forever. The plans are supported by the Fit Bestie pages and, later, by ads on this site.</p></details>
+<details><summary>Do I need any equipment or a gym?</summary><p>No. Every move uses your body, a chair and a wall. Your home is the gym for the whole first year.</p></details>
+<details><summary>I am a complete beginner. Where do I start?</summary><p>Start with the 30-Day Plan (comment PLAN). Day 1 is gentle, and every day tells you exactly which two moves to do.</p></details>
+<details><summary>I am skinny and want to gain muscle. Which plan?</summary><p>The Skinny to Strong plan (comment GAIN) — food first, two moves a day, and sleep treated as part of training.</p></details>
+<details><summary>How do I get a plan from a video?</summary><p>Comment the keyword shown in the video (PLAN, FIX, GLOW or GAIN) and you will be guided to the matching plan page here.</p></details>
 </div>
 
 <footer>
@@ -68,5 +144,12 @@ footer a{color:#d4af37;text-decoration:none}
 <p>Follow us: <a href="https://www.facebook.com/profile.php?id=61586488722090">Facebook</a> · <a href="https://www.instagram.com/fitbestiedaily1">Instagram</a></p>
 <p class="small">These plans are general fitness guidance, not medical advice. Stop if anything hurts and consult a professional for injuries or conditions.</p>
 </footer>
+<div class="stickybar"><span>Free plans on Facebook — comment <b>PLAN</b></span><a href="https://www.facebook.com/profile.php?id=61586488722090">Watch the reels</a></div>
+
+<script>
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+</script>
+
 </body>
 </html>
